@@ -1,0 +1,13 @@
+# Datos: no se redistribuyen
+06_Datos/*
+!06_Datos/README.md
+
+# Resultados: se generan al ejecutar el código
+08_Resultados/
+*.rds
+
+# Archivos locales de R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
